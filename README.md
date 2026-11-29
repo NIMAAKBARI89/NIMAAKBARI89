@@ -45,6 +45,10 @@ Recognized as an **IFIA Inv Member** by the International Federation of Inventor
 This project was developed to use AI to analyze students’ focus and engagement in the classroom and provide meaningful insights.
 
 I’m incredibly grateful to my teammates and everyone who supported us throughout this journey. This achievement motivates us to keep learning, innovating, and building better solutions. 🚀
+
+<p align="center">
+  <img src="achievements/innoverse.jpg" width="500" alt="INNOVERSE Silver Award">
+</p>
 ---
 
 ## 💻 Skills
